@@ -8,9 +8,10 @@ Explore the apps, visit their project pages, and download their public releases.
 
 | Side A — Business | Side B — Play |
 | --- | --- |
-| [Trier OS](https://github.com/DougTrier/trier-os) | [GenX Streamer](https://github.com/DougTrier/GenX-Streamer) |
-| [Trier Bridge](https://github.com/DougTrier/trier-bridge) | [Trier Fantasy Football](https://github.com/DougTrier/Trier_Fantasy_Football) |
-| [Aura by Trier OS](https://github.com/DougTrier/Aura-by-Trier-OS) | [MoreAI](https://github.com/DougTrier/MoreAI) |
+| [Trier OS](https://github.com/DougTrier/trier-os) | [GoldenAge Retro](https://github.com/DougTrier/GoldenAge-Retro) |
+| [Trier Bridge](https://github.com/DougTrier/trier-bridge) | [GenX Streamer](https://github.com/DougTrier/GenX-Streamer) |
+| [Aura by Trier OS](https://github.com/DougTrier/Aura-by-Trier-OS) | [Trier Fantasy Football](https://github.com/DougTrier/Trier_Fantasy_Football) |
+| | [More AI](https://github.com/DougTrier/MoreAI) |
 
 ## About this repository
 
